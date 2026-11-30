@@ -69,7 +69,7 @@
             "price": 9.39,
             "priceOriginal": "R$ 9,39",
             "coupon": null,
-            "lastUpdated": "2026-11-29"
+            "lastUpdated": "2026-11-30"
         },
         {
             "store": "Eneba",
@@ -78,7 +78,7 @@
             "price": 9.39,
             "priceOriginal": "R$ 9,39",
             "coupon": null,
-            "lastUpdated": "2026-11-29"
+            "lastUpdated": "2026-11-30"
         },
         {
             "store": "Fanatical",
@@ -87,7 +87,7 @@
             "price": 17.34,
             "priceOriginal": "$14.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-11-29"
+            "lastUpdated": "2026-11-30"
         },
         {
             "store": "Gamesplanet",
@@ -96,7 +96,7 @@
             "price": 17.34,
             "priceOriginal": "$14.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-11-29"
+            "lastUpdated": "2026-11-30"
         },
         {
             "store": "GOG",
@@ -105,7 +105,7 @@
             "price": 17.34,
             "priceOriginal": "$14.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-11-29"
+            "lastUpdated": "2026-11-30"
         },
         {
             "store": "PlayStation Store",
@@ -407,5 +407,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=P0VcBnGwjMk"
         }
     ],
-    "_pricesUpdated": "2026-11-29T20:17:12.788Z"
+    "_pricesUpdated": "2026-11-30T07:37:47.519Z"
 }
