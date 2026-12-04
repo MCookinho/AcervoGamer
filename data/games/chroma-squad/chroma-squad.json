@@ -219,7 +219,7 @@
             "url": "https://store.steampowered.com/app/251130/Chroma_Squad/",
             "price": 11.24,
             "priceOriginal": "R$ 11,24",
-            "lastUpdated": "2026-12-03"
+            "lastUpdated": "2026-12-04"
         },
         {
             "store": "GreenManGaming",
@@ -228,7 +228,16 @@
             "price": 21.75,
             "priceOriginal": "$14.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-03"
+            "lastUpdated": "2026-12-04"
+        },
+        {
+            "store": "DreamGame",
+            "url": "https://www.cheapshark.com/redirect?dealID=JRj8I%2FbeOb%2FiCtlj2Dgv%2BkMK7%2BL8gEulQsls3Uidnkw%3D",
+            "platform": "PC",
+            "price": 21.75,
+            "priceOriginal": "$14.99 USD",
+            "coupon": null,
+            "lastUpdated": "2026-12-04"
         },
         {
             "store": "App Store",
@@ -277,7 +286,7 @@
             "price": 73.25,
             "priceOriginal": "$14.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-03"
+            "lastUpdated": "2026-12-04"
         },
         {
             "store": "Gamesplanet",
@@ -286,7 +295,7 @@
             "price": 78.24,
             "priceOriginal": "$14.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-03"
+            "lastUpdated": "2026-12-04"
         },
         {
             "store": "Humble Bundle",
@@ -296,15 +305,6 @@
             "priceOriginal": null,
             "coupon": null,
             "lastUpdated": "2026-11-23"
-        },
-        {
-            "store": "DreamGame",
-            "url": "https://www.cheapshark.com/redirect?dealID=JRj8I%2FbeOb%2FiCtlj2Dgv%2BkMK7%2BL8gEulQsls3Uidnkw%3D",
-            "platform": "PC",
-            "price": 86.94,
-            "priceOriginal": null,
-            "coupon": null,
-            "lastUpdated": "2026-12-03"
         },
         {
             "store": "GOG",
@@ -322,7 +322,7 @@
             "price": 86.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-03"
+            "lastUpdated": "2026-12-04"
         },
         {
             "store": "WinGameStore",
@@ -331,7 +331,7 @@
             "price": 86.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-03"
+            "lastUpdated": "2026-12-04"
         },
         {
             "store": "IndieGala",
@@ -340,7 +340,7 @@
             "price": 86.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-03"
+            "lastUpdated": "2026-12-04"
         }
     ],
     "gameplays": [
@@ -415,5 +415,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=LHbjVp_W7bw"
         }
     ],
-    "_pricesUpdated": "2026-12-03T06:49:12.578Z"
+    "_pricesUpdated": "2026-12-04T07:41:13.863Z"
 }
