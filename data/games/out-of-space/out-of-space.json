@@ -96,16 +96,7 @@
             "url": "https://store.steampowered.com/app/400080/Out_of_Space/",
             "price": 7.24,
             "priceOriginal": "R$ 7,24",
-            "lastUpdated": "2026-12-04"
-        },
-        {
-            "store": "GreenManGaming",
-            "url": "https://www.cheapshark.com/redirect?dealID=lv%2BtVbsXpxQ1Pzwpiw6GKX%2BN4vAo9goFm6njT4bQSBw%3D",
-            "platform": "PC",
-            "price": 21.75,
-            "priceOriginal": "$14.99 USD",
-            "coupon": null,
-            "lastUpdated": "2026-12-04"
+            "lastUpdated": "2026-12-05"
         },
         {
             "store": "DreamGame",
@@ -114,7 +105,7 @@
             "price": 21.75,
             "priceOriginal": "$14.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-04"
+            "lastUpdated": "2026-12-05"
         },
         {
             "store": "PlayStation Store",
@@ -147,7 +138,7 @@
             "price": 68.44,
             "priceOriginal": "$14.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-04"
+            "lastUpdated": "2026-12-05"
         },
         {
             "store": "Gamesplanet",
@@ -156,7 +147,16 @@
             "price": 78.24,
             "priceOriginal": "$14.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-04"
+            "lastUpdated": "2026-12-05"
+        },
+        {
+            "store": "GreenManGaming",
+            "url": "https://www.cheapshark.com/redirect?dealID=lv%2BtVbsXpxQ1Pzwpiw6GKX%2BN4vAo9goFm6njT4bQSBw%3D",
+            "platform": "PC",
+            "price": 86.94,
+            "priceOriginal": null,
+            "coupon": null,
+            "lastUpdated": "2026-12-05"
         },
         {
             "store": "Humble Bundle",
@@ -174,7 +174,7 @@
             "price": 86.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-04"
+            "lastUpdated": "2026-12-05"
         },
         {
             "store": "WinGameStore",
@@ -183,7 +183,7 @@
             "price": 86.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-04"
+            "lastUpdated": "2026-12-05"
         },
         {
             "store": "IndieGala",
@@ -192,7 +192,7 @@
             "price": 86.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-04"
+            "lastUpdated": "2026-12-05"
         }
     ],
     "gameplays": [
@@ -267,5 +267,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=WOiwB8-JPwM"
         }
     ],
-    "_pricesUpdated": "2026-12-04T20:37:07.134Z"
+    "_pricesUpdated": "2026-12-05T07:09:21.059Z"
 }
