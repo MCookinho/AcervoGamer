@@ -73,7 +73,7 @@
             "price": 3.99,
             "priceOriginal": "R$ 3,99",
             "coupon": null,
-            "lastUpdated": "2026-12-08"
+            "lastUpdated": "2026-12-09"
         },
         {
             "store": "Eneba",
@@ -82,7 +82,7 @@
             "price": 3.99,
             "priceOriginal": "R$ 3,99",
             "coupon": null,
-            "lastUpdated": "2026-12-08"
+            "lastUpdated": "2026-12-09"
         },
         {
             "store": "Fanatical",
@@ -127,7 +127,7 @@
             "price": 57.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-08"
+            "lastUpdated": "2026-12-09"
         },
         {
             "store": "Humble Bundle",
@@ -919,5 +919,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=Y50TVM0gHKQ"
         }
     ],
-    "_pricesUpdated": "2026-12-08T17:59:34.977Z"
+    "_pricesUpdated": "2026-12-09T03:37:43.322Z"
 }
