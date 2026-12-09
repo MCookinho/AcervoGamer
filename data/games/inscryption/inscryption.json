@@ -210,20 +210,20 @@
     ],
     "stores": [
         {
+            "store": "Steam",
+            "platform": "PC",
+            "url": "https://store.steampowered.com/app/1092790/Inscryption/",
+            "price": 12.49,
+            "priceOriginal": "R$ 12,49",
+            "lastUpdated": "2026-12-09"
+        },
+        {
             "store": "GOG",
             "url": "https://www.gog.com/game/inscryption",
             "platform": "PC",
             "price": 46.34,
             "priceOriginal": "$19.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-09"
-        },
-        {
-            "store": "Steam",
-            "platform": "PC",
-            "url": "https://store.steampowered.com/app/1092790/Inscryption/",
-            "price": 49.99,
-            "priceOriginal": "R$ 49,99",
             "lastUpdated": "2026-12-09"
         },
         {
@@ -318,5 +318,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=Mj2VSMbgwIE"
         }
     ],
-    "_pricesUpdated": "2026-12-09T03:37:33.539Z"
+    "_pricesUpdated": "2026-12-09T20:27:21.367Z"
 }

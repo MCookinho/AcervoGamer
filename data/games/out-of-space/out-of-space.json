@@ -99,15 +99,6 @@
             "lastUpdated": "2026-12-09"
         },
         {
-            "store": "DreamGame",
-            "url": "https://www.cheapshark.com/redirect?dealID=ABcbuABE7uzPUZH5%2F25xi2LG8WkkM9h09ULI8CPcYVI%3D",
-            "platform": "PC",
-            "price": 21.75,
-            "priceOriginal": "$14.99 USD",
-            "coupon": null,
-            "lastUpdated": "2026-12-09"
-        },
-        {
             "store": "PlayStation Store",
             "platform": "PlayStation 4",
             "url": "https://store.playstation.com/pt-br/product/HP0700-PPSA01440_00-OUTOFSPACE0000000",
@@ -146,6 +137,15 @@
             "platform": "PC",
             "price": 78.24,
             "priceOriginal": "$14.99 USD",
+            "coupon": null,
+            "lastUpdated": "2026-12-09"
+        },
+        {
+            "store": "DreamGame",
+            "url": "https://www.cheapshark.com/redirect?dealID=ABcbuABE7uzPUZH5%2F25xi2LG8WkkM9h09ULI8CPcYVI%3D",
+            "platform": "PC",
+            "price": 86.94,
+            "priceOriginal": null,
             "coupon": null,
             "lastUpdated": "2026-12-09"
         },
@@ -267,5 +267,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=WOiwB8-JPwM"
         }
     ],
-    "_pricesUpdated": "2026-12-09T03:37:37.096Z"
+    "_pricesUpdated": "2026-12-09T20:27:25.507Z"
 }
