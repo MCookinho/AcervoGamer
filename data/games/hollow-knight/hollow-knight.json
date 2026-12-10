@@ -275,7 +275,7 @@
             "url": "https://store.steampowered.com/app/367520/Hollow_Knight/",
             "price": 23.49,
             "priceOriginal": "R$ 23,49",
-            "lastUpdated": "2026-12-09"
+            "lastUpdated": "2026-12-10"
         },
         {
             "store": "Nintendo eShop",
@@ -311,7 +311,7 @@
             "price": 86.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-09"
+            "lastUpdated": "2026-12-10"
         },
         {
             "store": "GOG",
@@ -320,7 +320,7 @@
             "price": 86.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-09"
+            "lastUpdated": "2026-12-10"
         }
     ],
     "gameplays": [
@@ -395,5 +395,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=511FfBsQ6tk"
         }
     ],
-    "_pricesUpdated": "2026-12-09T20:27:07.793Z"
+    "_pricesUpdated": "2026-12-10T14:01:58.116Z"
 }
