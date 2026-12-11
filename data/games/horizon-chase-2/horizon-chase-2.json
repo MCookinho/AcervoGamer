@@ -156,6 +156,15 @@
     ],
     "stores": [
         {
+            "store": "Epic Games Store",
+            "url": "https://store.epicgames.com/p/horizon-chase-2",
+            "platform": "PC",
+            "price": 57.94,
+            "priceOriginal": "$24.99 USD",
+            "coupon": null,
+            "lastUpdated": "2026-12-11"
+        },
+        {
             "store": "Nintendo eShop",
             "platform": "Nintendo Switch",
             "url": "https://www.nintendo.com/games/store/horizon-chase-2-switch/",
@@ -174,15 +183,6 @@
             "price": 124.99
         },
         {
-            "store": "Epic Games Store",
-            "url": "https://store.epicgames.com/p/horizon-chase-2",
-            "platform": "PC",
-            "price": 144.94,
-            "priceOriginal": null,
-            "coupon": null,
-            "lastUpdated": "2026-12-10"
-        },
-        {
             "store": "Humble Bundle",
             "url": "https://www.cheapshark.com/redirect?dealID=rwSyeKth%2Bz6tccpCaaRaWKxaj%2BXOl5i3Dq30xRj4QNs%3D",
             "platform": "PC",
@@ -198,7 +198,7 @@
             "price": 144.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-10"
+            "lastUpdated": "2026-12-11"
         },
         {
             "store": "GreenManGaming",
@@ -207,7 +207,7 @@
             "price": 144.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-10"
+            "lastUpdated": "2026-12-11"
         }
     ],
     "gameplays": [
@@ -282,5 +282,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=36_TnPea6RE"
         }
     ],
-    "_pricesUpdated": "2026-12-10T14:01:58.736Z"
+    "_pricesUpdated": "2026-12-11T09:04:12.252Z"
 }

@@ -215,7 +215,7 @@
             "url": "https://store.steampowered.com/app/1092790/Inscryption/",
             "price": 12.49,
             "priceOriginal": "R$ 12,49",
-            "lastUpdated": "2026-12-10"
+            "lastUpdated": "2026-12-11"
         },
         {
             "store": "GOG",
@@ -224,7 +224,7 @@
             "price": 46.34,
             "priceOriginal": "$19.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-10"
+            "lastUpdated": "2026-12-11"
         },
         {
             "store": "Epic Games Store",
@@ -239,7 +239,7 @@
             "price": 115.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-10"
+            "lastUpdated": "2026-12-11"
         },
         {
             "store": "Gamesplanet",
@@ -248,7 +248,7 @@
             "price": 115.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-10"
+            "lastUpdated": "2026-12-11"
         },
         {
             "store": "Humble Bundle",
@@ -318,5 +318,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=Mj2VSMbgwIE"
         }
     ],
-    "_pricesUpdated": "2026-12-10T14:01:59.998Z"
+    "_pricesUpdated": "2026-12-11T09:04:13.252Z"
 }
