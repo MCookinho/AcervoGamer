@@ -275,7 +275,25 @@
             "url": "https://store.steampowered.com/app/367520/Hollow_Knight/",
             "price": 23.49,
             "priceOriginal": "R$ 23,49",
-            "lastUpdated": "2026-12-11"
+            "lastUpdated": "2026-12-12"
+        },
+        {
+            "store": "GOG",
+            "url": "https://www.gog.com/game/hollow_knight",
+            "platform": "PC",
+            "price": 43.44,
+            "priceOriginal": "$14.99 USD",
+            "coupon": null,
+            "lastUpdated": "2026-12-12"
+        },
+        {
+            "store": "GreenManGaming",
+            "url": "https://www.cheapshark.com/redirect?dealID=5VF9XyJYay3sxtLmv7WvFpUvv7fxO%2B0rBBuC2pyXAzM%3D",
+            "platform": "PC",
+            "price": 43.5,
+            "priceOriginal": "$14.99 USD",
+            "coupon": null,
+            "lastUpdated": "2026-12-12"
         },
         {
             "store": "Nintendo eShop",
@@ -303,24 +321,6 @@
             "priceOriginal": null,
             "coupon": null,
             "lastUpdated": "2026-11-23"
-        },
-        {
-            "store": "GreenManGaming",
-            "url": "https://www.cheapshark.com/redirect?dealID=5VF9XyJYay3sxtLmv7WvFpUvv7fxO%2B0rBBuC2pyXAzM%3D",
-            "platform": "PC",
-            "price": 86.94,
-            "priceOriginal": null,
-            "coupon": null,
-            "lastUpdated": "2026-12-11"
-        },
-        {
-            "store": "GOG",
-            "url": "https://www.gog.com/game/hollow_knight",
-            "platform": "PC",
-            "price": 86.94,
-            "priceOriginal": null,
-            "coupon": null,
-            "lastUpdated": "2026-12-11"
         }
     ],
     "gameplays": [
@@ -395,5 +395,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=511FfBsQ6tk"
         }
     ],
-    "_pricesUpdated": "2026-12-11T09:04:11.672Z"
+    "_pricesUpdated": "2026-12-12T05:38:41.536Z"
 }

@@ -162,7 +162,16 @@
             "price": 57.94,
             "priceOriginal": "$24.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-11"
+            "lastUpdated": "2026-12-12"
+        },
+        {
+            "store": "GreenManGaming",
+            "url": "https://www.cheapshark.com/redirect?dealID=5njVGCD%2FXKqAT1RfZhUOurcS0mkIdyxbAlAO%2BPnU704%3D",
+            "platform": "PC",
+            "price": 58,
+            "priceOriginal": "$24.99 USD",
+            "coupon": null,
+            "lastUpdated": "2026-12-12"
         },
         {
             "store": "Nintendo eShop",
@@ -198,16 +207,7 @@
             "price": 144.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-11"
-        },
-        {
-            "store": "GreenManGaming",
-            "url": "https://www.cheapshark.com/redirect?dealID=5njVGCD%2FXKqAT1RfZhUOurcS0mkIdyxbAlAO%2BPnU704%3D",
-            "platform": "PC",
-            "price": 144.94,
-            "priceOriginal": null,
-            "coupon": null,
-            "lastUpdated": "2026-12-11"
+            "lastUpdated": "2026-12-12"
         }
     ],
     "gameplays": [
@@ -282,5 +282,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=36_TnPea6RE"
         }
     ],
-    "_pricesUpdated": "2026-12-11T09:04:12.252Z"
+    "_pricesUpdated": "2026-12-12T05:38:42.531Z"
 }
