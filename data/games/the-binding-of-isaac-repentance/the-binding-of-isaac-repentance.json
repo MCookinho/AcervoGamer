@@ -157,8 +157,8 @@
             "store": "GOG",
             "url": "https://www.cheapshark.com/redirect?dealID=fHn5TjEgtz5q8iErOajUr7q8156vJxBtFyHKRlbVMn0%3D",
             "platform": "PC",
-            "price": 86.94,
-            "priceOriginal": null,
+            "price": 57.36,
+            "priceOriginal": "$14.99 USD",
             "coupon": null,
             "lastUpdated": "2026-12-17"
         },
@@ -247,5 +247,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=aSIMYlB2ibM"
         }
     ],
-    "_pricesUpdated": "2026-12-17T12:44:59.673Z"
+    "_pricesUpdated": "2026-12-17T21:56:20.649Z"
 }

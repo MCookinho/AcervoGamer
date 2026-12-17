@@ -52,8 +52,8 @@
             "store": "Steam",
             "url": "https://store.steampowered.com/app/1150690/OMORI/",
             "platform": "PC",
-            "price": 37.99,
-            "priceOriginal": "R$ 37,99",
+            "price": 26.59,
+            "priceOriginal": "R$ 26,59",
             "coupon": null,
             "lastUpdated": "2026-12-17"
         },
@@ -61,8 +61,8 @@
             "store": "Eneba",
             "url": "https://www.eneba.com/steam-omori",
             "platform": "PC",
-            "price": 37.99,
-            "priceOriginal": "R$ 37,99",
+            "price": 26.59,
+            "priceOriginal": "R$ 26,59",
             "coupon": null,
             "lastUpdated": "2026-12-17"
         },
@@ -1448,5 +1448,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=H63xnQxQHsA"
         }
     ],
-    "_pricesUpdated": "2026-12-17T12:44:55.701Z"
+    "_pricesUpdated": "2026-12-17T21:56:17.447Z"
 }

@@ -161,8 +161,8 @@
             "store": "Steam",
             "platform": "PC",
             "url": "https://store.steampowered.com/app/2784470/9_Kings/",
-            "price": 39.99,
-            "priceOriginal": "R$ 39,99",
+            "price": 17.99,
+            "priceOriginal": "R$ 17,99",
             "lastUpdated": "2026-12-17"
         },
         {
@@ -283,5 +283,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=7UAHAjXAfpE"
         }
     ],
-    "_pricesUpdated": "2026-12-17T12:44:35.369Z"
+    "_pricesUpdated": "2026-12-17T21:55:58.643Z"
 }

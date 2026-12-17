@@ -49,8 +49,8 @@
             "store": "Steam",
             "url": "https://store.steampowered.com/app/1671210/DELTARUNE/",
             "platform": "PC",
-            "price": 73.99,
-            "priceOriginal": "R$ 73,99",
+            "price": 59.19,
+            "priceOriginal": "R$ 59,19",
             "coupon": null,
             "lastUpdated": "2026-12-17"
         },
@@ -1787,5 +1787,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=TnXJqysGyPY"
         }
     ],
-    "_pricesUpdated": "2026-12-17T12:44:45.536Z"
+    "_pricesUpdated": "2026-12-17T21:56:09.005Z"
 }
