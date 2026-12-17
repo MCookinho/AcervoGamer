@@ -220,7 +220,7 @@
             "price": 17.34,
             "priceOriginal": "$14.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-16"
+            "lastUpdated": "2026-12-17"
         },
         {
             "store": "DreamGame",
@@ -229,7 +229,7 @@
             "price": 21.75,
             "priceOriginal": "$14.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-16"
+            "lastUpdated": "2026-12-17"
         },
         {
             "store": "GreenManGaming",
@@ -238,7 +238,7 @@
             "price": 21.75,
             "priceOriginal": "$14.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-16"
+            "lastUpdated": "2026-12-17"
         },
         {
             "store": "App Store",
@@ -262,7 +262,7 @@
             "url": "https://store.steampowered.com/app/251130/Chroma_Squad/",
             "price": 44.99,
             "priceOriginal": "R$ 44,99",
-            "lastUpdated": "2026-12-16"
+            "lastUpdated": "2026-12-17"
         },
         {
             "store": "PlayStation Store",
@@ -295,7 +295,7 @@
             "price": 78.24,
             "priceOriginal": "$14.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-16"
+            "lastUpdated": "2026-12-17"
         },
         {
             "store": "Humble Bundle",
@@ -322,7 +322,7 @@
             "price": 86.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-16"
+            "lastUpdated": "2026-12-17"
         },
         {
             "store": "WinGameStore",
@@ -331,7 +331,7 @@
             "price": 86.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-16"
+            "lastUpdated": "2026-12-17"
         },
         {
             "store": "IndieGala",
@@ -340,7 +340,7 @@
             "price": 86.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-16"
+            "lastUpdated": "2026-12-17"
         }
     ],
     "gameplays": [
@@ -415,5 +415,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=LHbjVp_W7bw"
         }
     ],
-    "_pricesUpdated": "2026-12-16T23:54:45.023Z"
+    "_pricesUpdated": "2026-12-17T05:28:02.368Z"
 }
