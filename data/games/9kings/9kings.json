@@ -163,7 +163,7 @@
             "url": "https://store.steampowered.com/app/2784470/9_Kings/",
             "price": 17.99,
             "priceOriginal": "R$ 17,99",
-            "lastUpdated": "2026-12-18"
+            "lastUpdated": "2026-12-19"
         },
         {
             "store": "GOG",
@@ -172,7 +172,7 @@
             "price": 57.94,
             "priceOriginal": "$19.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-18"
+            "lastUpdated": "2026-12-19"
         },
         {
             "store": "GreenManGaming",
@@ -181,7 +181,7 @@
             "price": 58,
             "priceOriginal": "$19.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-18"
+            "lastUpdated": "2026-12-19"
         },
         {
             "store": "Epic Games Store",
@@ -190,7 +190,7 @@
             "price": 115.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-18"
+            "lastUpdated": "2026-12-19"
         },
         {
             "store": "Gamesplanet",
@@ -199,7 +199,7 @@
             "price": 115.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-18"
+            "lastUpdated": "2026-12-19"
         },
         {
             "store": "Humble Bundle",
@@ -283,5 +283,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=7UAHAjXAfpE"
         }
     ],
-    "_pricesUpdated": "2026-12-18T21:47:11.691Z"
+    "_pricesUpdated": "2026-12-19T04:44:37.386Z"
 }
