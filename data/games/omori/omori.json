@@ -55,7 +55,7 @@
             "price": 26.59,
             "priceOriginal": "R$ 26,59",
             "coupon": null,
-            "lastUpdated": "2026-12-24"
+            "lastUpdated": "2026-12-25"
         },
         {
             "store": "Eneba",
@@ -64,7 +64,7 @@
             "price": 26.59,
             "priceOriginal": "R$ 26,59",
             "coupon": null,
-            "lastUpdated": "2026-12-24"
+            "lastUpdated": "2026-12-25"
         },
         {
             "store": "Fanatical",
@@ -1448,5 +1448,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=H63xnQxQHsA"
         }
     ],
-    "_pricesUpdated": "2026-12-24T22:40:59.561Z"
+    "_pricesUpdated": "2026-12-25T05:31:23.755Z"
 }
