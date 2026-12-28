@@ -57,7 +57,7 @@
             "price": 12.5,
             "priceOriginal": "R$ 12,50",
             "coupon": null,
-            "lastUpdated": "2026-12-27"
+            "lastUpdated": "2026-12-28"
         },
         {
             "store": "Eneba",
@@ -66,7 +66,7 @@
             "price": 12.5,
             "priceOriginal": "R$ 12,50",
             "coupon": null,
-            "lastUpdated": "2026-12-27"
+            "lastUpdated": "2026-12-28"
         },
         {
             "store": "Fanatical",
@@ -75,7 +75,7 @@
             "price": 45.76,
             "priceOriginal": "$9.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-27"
+            "lastUpdated": "2026-12-28"
         },
         {
             "store": "Nintendo eShop",
@@ -111,7 +111,7 @@
             "price": 57.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2026-12-27"
+            "lastUpdated": "2026-12-28"
         },
         {
             "store": "Humble Bundle",
@@ -841,5 +841,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=sPdHWYjju34"
         }
     ],
-    "_pricesUpdated": "2026-12-27T22:01:29.324Z"
+    "_pricesUpdated": "2026-12-28T05:46:34.109Z"
 }
