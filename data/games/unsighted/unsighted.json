@@ -230,7 +230,7 @@
             "url": "https://store.steampowered.com/app/1062110/Unsighted/",
             "price": 19.99,
             "priceOriginal": "R$ 19,99",
-            "lastUpdated": "2026-12-29"
+            "lastUpdated": "2026-12-30"
         },
         {
             "store": "Fanatical",
@@ -239,7 +239,7 @@
             "price": 38.8,
             "priceOriginal": "$19.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-29"
+            "lastUpdated": "2026-12-30"
         },
         {
             "store": "WinGameStore",
@@ -248,7 +248,7 @@
             "price": 43.44,
             "priceOriginal": "$19.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-29"
+            "lastUpdated": "2026-12-30"
         },
         {
             "store": "IndieGala",
@@ -257,7 +257,7 @@
             "price": 46.34,
             "priceOriginal": "$19.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-29"
+            "lastUpdated": "2026-12-30"
         },
         {
             "store": "GOG",
@@ -266,7 +266,7 @@
             "price": 46.34,
             "priceOriginal": "$19.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-29"
+            "lastUpdated": "2026-12-30"
         },
         {
             "store": "GamersGate",
@@ -275,7 +275,7 @@
             "price": 46.4,
             "priceOriginal": "$19.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-29"
+            "lastUpdated": "2026-12-30"
         },
         {
             "store": "GreenManGaming",
@@ -284,7 +284,7 @@
             "price": 46.4,
             "priceOriginal": "$19.99 USD",
             "coupon": null,
-            "lastUpdated": "2026-12-29"
+            "lastUpdated": "2026-12-30"
         },
         {
             "store": "Nintendo eShop",
@@ -386,5 +386,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=7LDQts05QFg"
         }
     ],
-    "_pricesUpdated": "2026-12-29T23:21:25.646Z"
+    "_pricesUpdated": "2026-12-30T05:51:08.646Z"
 }
