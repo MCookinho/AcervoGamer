@@ -162,7 +162,7 @@
             "price": 57.94,
             "priceOriginal": "$24.99 USD",
             "coupon": null,
-            "lastUpdated": "2027-01-01"
+            "lastUpdated": "2027-01-02"
         },
         {
             "store": "GreenManGaming",
@@ -171,7 +171,7 @@
             "price": 58,
             "priceOriginal": "$24.99 USD",
             "coupon": null,
-            "lastUpdated": "2027-01-01"
+            "lastUpdated": "2027-01-02"
         },
         {
             "store": "Nintendo eShop",
@@ -207,7 +207,7 @@
             "price": 144.94,
             "priceOriginal": null,
             "coupon": null,
-            "lastUpdated": "2027-01-01"
+            "lastUpdated": "2027-01-02"
         }
     ],
     "gameplays": [
@@ -282,5 +282,5 @@
             "youtubeUrl": "https://www.youtube.com/watch?v=36_TnPea6RE"
         }
     ],
-    "_pricesUpdated": "2027-01-01T19:41:05.399Z"
+    "_pricesUpdated": "2027-01-02T05:41:58.581Z"
 }
